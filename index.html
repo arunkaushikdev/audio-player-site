@@ -3,12 +3,16 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0a10">
     <title>Audio Player: offline music player for Android</title>
     <meta name="description" content="An offline music player for Android with no account, no ads and no uploads.">
     <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
+    <div class="glow one"></div>
+    <div class="glow two"></div>
     <header class="wrap">
       <a class="brand" href="index.html"><img src="icon.svg" alt="">Audio Player</a>
       <nav>
@@ -17,46 +21,129 @@
         <a href="terms.html">Terms of Use</a>
       </nav>
     </header>
-    <main class="wrap">
-      <section class="hero">
+    <main>
+      <div class="wrap hero">
         <div>
-          <h1>Your music, on your phone</h1>
-          <p class="lead">Audio Player is an offline music player for Android. It plays the audio files already on your device, with no account and no uploads.</p>
-          <span class="badge">Coming soon to Google Play</span>
+          <span class="chip"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Offline music player for Android</span>
+          <h1>Your music.<br><span class="shine">Spinning beautifully.</span></h1>
+          <p class="lead">Audio Player plays the songs already on your phone with a vinyl-style player, smooth gestures and no account.</p>
+          <div class="actions">
+            <span class="button main"><span class="pulse"></span>Coming soon to Google Play</span>
+            <a class="button" href="#features">Explore features</a>
+          </div>
+          <ul class="trust">
+            <li>No ads</li>
+            <li>No account</li>
+            <li>No uploads</li>
+          </ul>
         </div>
-        <div>
-          <div class="record" role="img" aria-label="A spinning vinyl record"></div>
+        <div class="stage" aria-hidden="true">
+          <div class="phone">
+            <small>NOW PLAYING</small>
+            <div class="deck">
+              <div class="record"></div>
+              <div class="gloss"></div>
+              <div class="arm"></div>
+            </div>
+            <b>Midnight Drive</b>
+            <small>Sample track</small>
+            <div class="wave"><i style="--h:0.50rem;--d:-0.00s"></i><i style="--h:1.81rem;--d:-0.16s"></i><i style="--h:1.79rem;--d:-0.32s"></i><i style="--h:0.84rem;--d:-0.48s"></i><i style="--h:0.57rem;--d:-0.64s"></i><i style="--h:0.98rem;--d:-0.80s"></i><i style="--h:1.34rem;--d:-0.96s"></i><i style="--h:0.53rem;--d:-0.00s"></i><i style="--h:1.91rem;--d:-0.16s"></i><i style="--h:2.21rem;--d:-0.32s"></i><i style="--h:1.13rem;--d:-0.48s"></i><i style="--h:0.99rem;--d:-0.64s"></i><i style="--h:0.98rem;--d:-0.80s"></i><i style="--h:0.63rem;--d:-0.96s"></i><i style="--h:0.53rem;--d:-0.00s"></i><i style="--h:1.58rem;--d:-0.16s"></i><i style="--h:2.12rem;--d:-0.32s"></i><i style="--h:1.21rem;--d:-0.48s"></i><i style="--h:1.29rem;--d:-0.64s"></i><i style="--h:1.80rem;--d:-0.80s"></i><i style="--h:1.09rem;--d:-0.96s"></i><i style="--h:0.51rem;--d:-0.00s"></i><i style="--h:0.91rem;--d:-0.16s"></i><i style="--h:1.56rem;--d:-0.32s"></i><i style="--h:1.09rem;--d:-0.48s"></i><i style="--h:1.36rem;--d:-0.64s"></i><i style="--h:2.24rem;--d:-0.80s"></i><i style="--h:1.62rem;--d:-0.96s"></i><i style="--h:0.57rem;--d:-0.00s"></i><i style="--h:0.89rem;--d:-0.16s"></i></div>
+            <div class="controls"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></div>
+          </div>
+          <div class="float one"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 4.6 13.9a5 5 0 0 1 7.1-7.1l.3.3.3-.3a5 5 0 0 1 7.1 7.1z"/></svg> Added to favourites</div>
+          <div class="float two"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg> Sleep timer: 30 min</div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true"><div><span>Albums</span><span>Artists</span><span>Folders</span><span>Genres</span><span>Playlists</span><span>Favourites</span><span>Lyrics</span><span>Sleep timer</span><span>Crossfade</span><span>Works offline</span><span>Albums</span><span>Artists</span><span>Folders</span><span>Genres</span><span>Playlists</span><span>Favourites</span><span>Lyrics</span><span>Sleep timer</span><span>Crossfade</span><span>Works offline</span></div></div>
+
+      <section class="wrap block" id="features">
+        <div class="title">
+          <h2>Everything your library <span class="shine">needs</span></h2>
+          <p>Made for the music you own, with the controls you reach for every day.</p>
+        </div>
+        <div class="bento">
+          <article class="tile wide">
+            <div class="art covers" aria-hidden="true"><i style="--from:#3b82f6;--to:#7c5cff;--r:-12deg"></i><i style="--from:#f59e0b;--to:#ff7a59;--r:-4deg"></i><i style="--from:#ec4899;--to:#ff7a59;--r:4deg"></i><i style="--from:#2ee072;--to:#22c7e8;--r:12deg"></i></div>
+            <div>
+              <h3>Your whole library</h3>
+              <p>Songs, albums, artists, folders, genres and playlists from your phone, neatly sorted.</p>
+            </div>
+          </article>
+          <article class="tile">
+            <div class="art rows" aria-hidden="true"><span>Up next</span><span>After that</span><span>Later tonight</span></div>
+            <div>
+              <h3>Queue your way</h3>
+              <p>Play next, drag to reorder and save playlists.</p>
+            </div>
+          </article>
+          <article class="tile">
+            <div class="art bars" aria-hidden="true"><i style="--h:70%;--d:-0.00s"></i><i style="--h:94%;--d:-0.19s"></i><i style="--h:99%;--d:-0.38s"></i><i style="--h:84%;--d:-0.57s"></i><i style="--h:53%;--d:-0.76s"></i><i style="--h:44%;--d:-0.95s"></i><i style="--h:78%;--d:-0.00s"></i><i style="--h:98%;--d:-0.19s"></i><i style="--h:97%;--d:-0.38s"></i><i style="--h:77%;--d:-0.57s"></i><i style="--h:43%;--d:-0.76s"></i><i style="--h:55%;--d:-0.95s"></i><i style="--h:86%;--d:-0.00s"></i><i style="--h:100%;--d:-0.19s"></i><i style="--h:93%;--d:-0.38s"></i><i style="--h:68%;--d:-0.57s"></i><i style="--h:32%;--d:-0.76s"></i><i style="--h:65%;--d:-0.95s"></i></div>
+            <div>
+              <h3>Sound controls</h3>
+              <p>Crossfade, mono audio and volume boost.</p>
+            </div>
+          </article>
+          <article class="tile wide">
+            <div class="art play" aria-hidden="true"><div class="notice"><i></i><span><b>Midnight Drive</b>Sample track</span><em>⏮ ⏸ ⏭</em></div></div>
+            <div>
+              <h3>Keeps playing</h3>
+              <p>Background playback with notification, lock screen and headset controls.</p>
+            </div>
+          </article>
+          <article class="tile">
+            <div class="art pills" aria-hidden="true"><span>Shuffle all</span><span>Favourites</span><span>On repeat</span><span>Recently added</span></div>
+            <div>
+              <h3>Made for you</h3>
+              <p>Shuffle all, your favourites and the songs you keep on repeat.</p>
+            </div>
+          </article>
+          <article class="tile">
+            <div class="art pills" aria-hidden="true"><span>Sleep timer</span><span>1.25x</span><span>Lyrics</span><span>Share</span><span>Ringtone</span></div>
+            <div>
+              <h3>Little extras</h3>
+              <p>Sleep timer, playback speed, embedded lyrics, share and ringtone.</p>
+            </div>
+          </article>
+          <article class="tile">
+            <div class="art pills" aria-hidden="true"><span>Dark</span><span>Light</span><span>System</span><span>Artwork</span></div>
+            <div>
+              <h3>Make it yours</h3>
+              <p>Dark, light or system theme, plus your own playlist and album artwork.</p>
+            </div>
+          </article>
         </div>
       </section>
-      <section class="features">
-        <article class="card">
-          <h2>Your library</h2>
-          <p>Browse songs, albums, artists, folders, genres and playlists stored on your phone.</p>
-        </article>
-        <article class="card">
-          <h2>Vinyl player</h2>
-          <p>A spinning record with your cover art, a seek bar and swipe gestures.</p>
-        </article>
-        <article class="card">
-          <h2>Queue and playlists</h2>
-          <p>Play next, reorder the queue, save playlists and mark favourites.</p>
-        </article>
-        <article class="card">
-          <h2>Keeps playing</h2>
-          <p>Background playback with notification, lock screen and headset controls.</p>
-        </article>
-        <article class="card">
-          <h2>Sound controls</h2>
-          <p>Playback speed, crossfade, sleep timer, mono audio and volume boost.</p>
-        </article>
-        <article class="card">
-          <h2>Private by design</h2>
-          <p>No account, no ads and no analytics. Your music is never uploaded.</p>
-        </article>
+
+      <section class="wrap block">
+        <div class="themes">
+          <div>
+            <h2>Pick your <span class="shine">colour</span></h2>
+            <p>Choose an accent and the whole app follows it. Try it here.</p>
+            <div class="swatches" role="radiogroup" aria-label="Accent colour">
+              <input type="radio" name="accent" id="pink" aria-label="pink accent" style="--from:#ec4899;--to:#ff7a59" checked>
+              <input type="radio" name="accent" id="green" aria-label="green accent" style="--from:#2ee072;--to:#22c7e8">
+              <input type="radio" name="accent" id="blue" aria-label="blue accent" style="--from:#3b82f6;--to:#7c5cff">
+              <input type="radio" name="accent" id="purple" aria-label="purple accent" style="--from:#a855f7;--to:#ec4899">
+              <input type="radio" name="accent" id="red" aria-label="red accent" style="--from:#ef4444;--to:#f59e0b">
+              <input type="radio" name="accent" id="amber" aria-label="amber accent" style="--from:#f59e0b;--to:#ff7a59">
+            </div>
+          </div>
+          <div class="record" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="wrap block">
+        <div class="banner">
+          <h2>Your music stays yours</h2>
+          <p>No account, no ads and no analytics. Your songs and listening history stay on your phone.</p>
+          <a class="button" href="privacy.html">Read the privacy policy</a>
+        </div>
       </section>
     </main>
     <footer class="wrap">
-      <p>Audio Player for Android. Support: <a href="mailto:support-ap@googlegroups.com">support-ap@googlegroups.com</a></p>
+      <span>Audio Player for Android</span>
+      <span>Support: <a href="mailto:support-ap@googlegroups.com">support-ap@googlegroups.com</a></span>
     </footer>
   </body>
 </html>
