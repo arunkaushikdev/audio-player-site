@@ -1,0 +1,200 @@
+:root {
+  --bg: #0e0e13;
+  --card: #1c1c24;
+  --text: #ffffff;
+  --dim: #b4b4c2;
+  --line: #2a2a35;
+  --pink: #ec4899;
+  --coral: #ff7a59;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(70rem 40rem at 90% -10%, #ec489933, transparent 60%),
+    radial-gradient(60rem 40rem at -10% 40%, #ff7a5922, transparent 60%), var(--bg);
+  color: var(--text);
+  font: 16px/1.7 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  color: #f9a8d4;
+}
+
+.wrap {
+  width: min(62rem, 100% - 2.5rem);
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: var(--dim);
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current='page'] {
+  color: var(--text);
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  padding: 3rem 0 4rem;
+}
+
+.hero div:first-child {
+  flex: 1 1 20rem;
+}
+
+.hero div + div {
+  flex: 1 1 18rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.lead {
+  color: var(--dim);
+  max-width: 32rem;
+  margin-bottom: 1.5rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border-radius: 2rem;
+  background: linear-gradient(135deg, #be185d, #c2410c);
+  font-weight: 600;
+}
+
+.record {
+  width: min(18rem, 80vw);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: radial-gradient(
+      circle,
+      var(--bg) 0 3%,
+      transparent 3.5%
+    ),
+    radial-gradient(circle, var(--coral) 0 18%, var(--pink) 34%, transparent 34.5%),
+    repeating-radial-gradient(circle, #2b1420 0 3px, #4a1d34 4px 5px);
+  box-shadow: 0 0 4rem #ec489955;
+  animation: spin 14s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .record {
+    animation: none;
+  }
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  padding-bottom: 3rem;
+}
+
+.card,
+.doc {
+  background: var(--card);
+  border: 1px solid #ec489955;
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+.card h2 {
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.card p {
+  color: var(--dim);
+  font-size: 0.925rem;
+}
+
+.doc {
+  margin: 1rem 0 3rem;
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+}
+
+.doc h1 {
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+}
+
+.doc h2 {
+  font-size: 1.15rem;
+  margin: 2rem 0 0.5rem;
+}
+
+.doc p,
+.doc li {
+  color: var(--dim);
+}
+
+.doc p + p,
+.doc ul + p {
+  margin-top: 0.75rem;
+}
+
+.doc ul {
+  padding-left: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.doc strong {
+  color: var(--text);
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 1.5rem 0 2rem;
+  color: var(--dim);
+  font-size: 0.875rem;
+}
