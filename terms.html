@@ -10,15 +10,15 @@
     <link rel="preload" href="fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
   </head>
-  <body>
+  <body id="top">
     <div class="glow one"></div>
     <div class="glow two"></div>
     <header class="wrap">
-      <a class="brand" href="index.html"><img src="icon.svg" alt="">Audio Player</a>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html" aria-current="page">Terms of Use</a>
+      <a class="brand" href="index.html"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Audio Player</a>
+      <nav aria-label="Main">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#colours">Colours</a>
+        <a href="#support">Support</a>
       </nav>
     </header>
     <main class="wrap">
@@ -88,9 +88,33 @@
         </div>
       </div>
     </main>
-    <footer class="wrap">
-      <span>Audio Player for Android</span>
-      <span>Support: <a href="mailto:support-ap@googlegroups.com">support-ap@googlegroups.com</a></span>
+    <footer id="support">
+      <div class="wrap columns">
+        <div class="about">
+          <a class="brand" href="index.html"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Audio Player</a>
+          <p>An offline music player for Android. Your songs stay on your phone.</p>
+        </div>
+        <nav aria-label="Explore">
+          <h2>Explore</h2>
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#colours">Colours</a>
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html" aria-current="page">Terms of Use</a>
+        </nav>
+        <div class="help">
+          <h2>Need help?</h2>
+          <p>Found a bug or have an idea? Write to us.</p>
+          <a class="button" href="mailto:support-ap@googlegroups.com">support-ap@googlegroups.com</a>
+        </div>
+      </div>
+      <div class="wrap base">
+        <span>© 2026 Audio Player</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
     </footer>
   </body>
 </html>
