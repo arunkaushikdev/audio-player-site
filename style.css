@@ -613,6 +613,57 @@ a.button:hover {
   grid-column: span 4;
 }
 
+.tile.full {
+  grid-column: 1 / -1;
+  flex-flow: row wrap;
+  align-items: center;
+}
+
+.full > div {
+  flex: 1 1 15rem;
+}
+
+.shake {
+  gap: clamp(0.6rem, 3vw, 1.5rem);
+}
+
+.shake span {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid #ec489955;
+  border-radius: 2rem;
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.shake i {
+  flex: none;
+  width: 3.4rem;
+  height: 6.4rem;
+  border: 3px solid #f6f4fa;
+  border-radius: 0.9rem;
+  background: var(--grad);
+  box-shadow: 0 1rem 2rem #0009;
+  animation: shake 2.4s ease-in-out infinite;
+}
+
+@keyframes shake {
+  0%, 55%, 100% {
+    transform: none;
+  }
+
+  65% {
+    transform: translateX(0.5rem) rotate(14deg);
+  }
+
+  75% {
+    transform: translateX(-0.5rem) rotate(-14deg);
+  }
+
+  85% {
+    transform: translateX(0.25rem) rotate(7deg);
+  }
+}
+
 .tile:hover {
   transform: translateY(-6px);
   border-color: #ec489977;
